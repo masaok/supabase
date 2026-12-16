@@ -83,7 +83,7 @@
     "tailwindcss-animate": "^1.0.6",
     "tailwindcss-radix": "^2.0.0",
     "yup": "^1.4.0",
-    "zod": "^3.22.3"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@babel/plugin-syntax-flow": "^7.21.4",
@@ -111,11 +111,11 @@
     "common": "*",
     "config": "*",
     "copyfiles": "^2.4.1",
-    "glob": "^8.1.0",
+    "glob": "^15.0.5",
     "jest-environment-jsdom": "^29.7.0",
-    "next": "*",
+    "next": "^15.5.29",
     "sql-formatter": "^12.2.0",
-    "storybook": "^7.5.3",
+    "storybook": "^8.6.19",
     "storybook-dark-mode": "^3.0.1",
     "style-dictionary": "^3.7.1",
     "ts-jest": "^29.1.1",
