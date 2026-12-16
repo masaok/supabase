@@ -20,9 +20,8 @@
     "tsconfig": "*",
     "ui": "*"
   },
-  "devDependencies": {},
   "peerDependencies": {
-    "next": "*",
+    "next": "^15.5.29",
     "react": "*",
     "react-dom": "*"
   }
